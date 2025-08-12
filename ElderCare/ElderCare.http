@@ -1,0 +1,6 @@
+@ElderCare_HostAddress = http://localhost:5282
+
+GET {{ElderCare_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
